@@ -1,187 +1,222 @@
-<html>
-    <head>
-        <title>Michael Khaliavski - SV</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flexboxgrid/6.3.1/flexboxgrid.min.css"
-            type="text/css">
-        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway&family=Roboto&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0-2/css/all.min.css">
-        <link rel="stylesheet" href="styles.css" type="text/css">
-    </head>
-    <body>
-        <div class="container">
-            <section id="sheet">
-                <div class="row center-xs">
-                    <div class="col-xs-9">
-                        <div class="sheet">
-                            <div class="row">
-                                <div class="col-md-4 col-xs-12 aside">
-                                    <div class="row aside-photo-container center-xs">
-                                        <div class="aside-photo col-xs-12">
-                                            <img src="images/avatar32.jpg" alt="">
-                                        </div>
-                                        <div class="name-overlay">
-                                            <h1 class="name-overlay__header">Michael Khaliavski</h1>
-                                            <h4>Software Developer</h4>
-                                        </div>
-                                    </div>
-                                    <div class="row start-xs aside-cv">
-                                        <div class="col-xs-12">
-                                            <div class="cv-section">
-                                                <h1 class="cv-section__header">
-                                                    Contact
-                                                </h1>
-                                                <div class="cv-section__item">
-                                                    <div class="contact-item">
-                                                        <i class="fab fa-whatsapp icon"></i>
-                                                        <span>(+972) 55-270-3333</span>
-                                                    </div>
-                                                    <div class="contact-item">
-                                                        <i class="fab fa-linkedin icon"></i>
-                                                        <a href="https://www.linkedin.com/in/mkhaliavski" target="_blank">Michael Khaliavski</a>
-                                                    </div>
-                                                    <div class="contact-item">
-                                                        <i class="far fa-envelope icon"></i>
-                                                        <a href="mailto:mkhaliavski@gmail.com">mkhaliavski@gmail.com</a>
-                                                    </div>
-                                                    <div class="contact-item">
-                                                        <i class="fas fa-map-marker-alt icon"></i>
-                                                        <span href="mailto:mkhaliavski@gmail.com">Tel-Aviv, Israel</span>
-                                                    </div>
-                                                </div>    
-                                            </div>
-                                            <div class="cv-section">
-                                                <h1 class="cv-section__header">
-                                                    Education
-                                                </h1>
-                                            </div>
-                                            <div class="cv-section__item">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michael Khaliavski CV</title>
+<meta name="description" content="Michael Khaliavski: Frontend Tech Lead and Full-Stack Engineer with 10+ years of experience in React, TypeScript and Node.js, AI-assisted development and LLM integration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --text: #1d232b;
+    --muted: #55606e;
+    --accent: #1f4e79;
+    --accent-soft: #e8eef5;
+    --rule: #d5dbe3;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: #f3f5f8;
+    color: var(--text);
+    font-family: Inter, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.45;
+    /* Keep PDF text extractable: no ligatures, no letter-spacing tricks. */
+    font-variant-ligatures: none;
+    font-feature-settings: "liga" 0, "clig" 0;
+    letter-spacing: 0;
+  }
+  .page {
+    max-width: 210mm;
+    margin: 24px auto;
+    background: #fff;
+    padding: 0 16mm 14mm;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
 
-                                                <h4 class="degree-label">Bachelor of Computer Sciences</h4>
-                                                <a class="university-label" href="https://www.linkedin.com/school/belarusian-state-university-of-informatics-and-rad/about/" target="_blank">Belarusian State University of Informatics and Radioelectronics</a>
-                                                <div>2012-2017</div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="row start-xs">
-                                        <div class="col-xs-12">
-                                            <div class="cv-section">
-                                                <h1 class="cv-section__header">Skills</h1>
-                                                <div class="cv-section__item">
-                                                    <div class="skills-container">
-                                                        <span class="skill">Object-Oriented Programming</span>
-                                                        <span class="skill">Node.js</span>
-                                                        <span class="skill">AWS</span>
-                                                        <span class="skill">MongoDB</span>
-                                                        <span class="skill">Mongoose</span>
-                                                        <span class="skill">JavaScript</span>
-                                                        <span class="skill">TypeScript</span>
-                                                        <span class="skill">React</span>
-                                                        <span class="skill">Redux</span>
-                                                        <span class="skill">Redux Middleware</span>
-                                                        <span class="skill">Knockout JS</span>
-                                                        <span class="skill">HTML/CSS</span>
-                                                        <span class="skill">Mercurial</span>
-                                                        <span class="skill">Git</span>
-                                                        <span class="skill">SASS</span>
-                                                        <span class="skill">Agile</span>
-                                                        <span class="skill">Scrum</span>
-                                                        <span class="skill">Kanban</span>
-                                                    </div>
-                                                    
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-md-8 col-xs-12 start-xs main">
-                                    <div class="cv-section">
-                                        <h1 class="cv-section__header">
-                                            About
-                                        </h1>
-                                        <p class="cv-section__item">
-                                            Professional full-stack software developer with <span id="expYears"></span>+ years of experience specialized in creating and
-                                            designing web applications. Equipped with a diverse technical skill-set. Proficient in various
-                                            platforms, languages, and embedded systems. Experienced with the latest cutting edge
-                                            development tools and procedures. Able to effectively self-manage during independent projects,
-                                            as well as collaborate as part of a productive team. Getting inspired by challenging goals and
-                                            looking forward to applying my expertise, learning and evolving.
-                                        </p>
-                                    </div>
-                                    <div class="cv-section">
-                                        <h1 class="cv-section__header">
-                                            Work Experience
-                                        </h1>
-                                        <div class="position-container">
-                                            <div class="position">
-                                                <h3 class="position__header">Senior Software Engineer</h3> at
-                                                <span class="position__company">iTechArt</span>
-                                                <div class="position__period">September 2015 - August 2019</div>
-                                                <p class="position-description">
-                                                    iTechArt is a custom software development company that provides dedicated teams of hotshot engineers. We help VC-backed
-                                                    startups and fast-growing tech companies build successful, scalable products that users love. I was involved into various projects, such as:
-                                                </p>
-                                                <div class="position nested">
-                                                    <h4 class="position__header">Senior Software Engineer - LogicBlox</h4>
-                                                    <p>Retail platform that provides functionality of a flexible price management. Includes
-                                                    several types of prices that are aligned according to priority. Based on smart database platform
-                                                    developed on LogicQL - language that takes best ideas from database query languages and
-                                                    functional programming languages</p>
-                                                    <ul class="posiniton__responsibilities-container">
-                                                        <li>Design and development of integration services - Java, PostgreSQL, XSLT</li>
-                                                        <li>Backend development - LogicBlox</li>
-                                                        <li>Frontend development - React</li>
-                                                        <li>Prrformance issues resolving</li>
-                                                        <li>Bug fixing</li>
-                                                    </ul>
-                                                </div>
-                                                <div class="position nested">
-                                                    <h4 class="position__header">Software Engineer - Servall</h4>
-                                                    <p>Retail platform for selling appliance parts. Contains of 2 parts. The first one is a
-                                                    web-site based on ASP.NET MVC and Knockout JS. Key features are: cart and multi-step checkout
-                                                    process, integration with payment system, widget for viewing appliance part schemas. The
-                                                    second one is a series of client-based websites built on Telerik Sitefinity CMS.</p>
-                                                    <ul class="posiniton__responsibilities-container">
-                                                        <li>Front-end development - Knockout JS)</li>
-                                                        <li>Back-end development - ASP.NET MVC, WCF Services, MSSQL</li>
-                                                        <li>Bug fixing</li>
-                                                        <li>Communication with the client</li>
-                                                    </ul>
-                                                </div>
-                                            </div>
-                                            <div class="position">
-                                                <h3 class="position__header">Senior Software Engineer</h3> at
-                                                <span class="position__company">STEPS</span>
-                                                <div class="position__period">March 2020 - current</div>
-                                                <p class="position__description">
-                                                    STEPS is the app for communities to share information about places. It lets you build and manage maps, invite collaborators, and much more. Customize maps based on your needs. You
-                                                    decide the parameters relevant to your community.
-                                                </p>
-                                                <ul class="posiniton__responsibilities-container">
-                                                    <li>Backend development - Node.js, AWS, Serverless, MongoDb, Mongoose, Mocha</li>
-                                                    <li>Prrformance issues resolving</li>
-                                                    <li>Frontend development - React.js, Next.js, SASS</li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </div>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0-2/js/all.min.js" lang="javascript"></script>
-        <script lang="javascript">
-            var span = document.getElementById('expYears');
+  header {
+    border-top: 6px solid var(--accent);
+    padding: 12mm 0 5mm;
+    border-bottom: 1px solid var(--rule);
+  }
+  h1 { margin: 0; font-size: 22pt; font-weight: 700; line-height: 1.15; }
+  .headline { margin: 4px 0 8px; font-size: 11pt; font-weight: 500; color: var(--accent); }
+  .contact { margin: 0; color: var(--muted); font-size: 9.5pt; }
+  .contact .item { white-space: nowrap; }
+  .contact .item + .item::before { content: "|"; margin: 0 6px; color: var(--rule); }
 
-            while (span.firstChild) {
-                span.removeChild(span.firstChild);
-            }
+  h2 {
+    margin: 16px 0 6px;
+    font-size: 11pt;
+    font-weight: 700;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+  p { margin: 0 0 6px; }
 
-            span.appendChild(document.createTextNode(+(new Date().getFullYear()) - 2015));
-        </script>
-    </body>
+  .skills p { margin-bottom: 3px; }
+  .skills strong { font-weight: 600; }
+
+  .job { margin-bottom: 12px; break-inside: avoid; page-break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .job-title { margin: 0; font-size: 10.5pt; font-weight: 600; }
+  .job-title .company { color: var(--accent); }
+  .dates { margin: 0; flex-shrink: 0; color: var(--muted); font-size: 9.5pt; white-space: nowrap; }
+  .intro { margin: 2px 0 3px; color: var(--muted); }
+  ul { margin: 0 0 5px; padding-left: 16px; }
+  li { margin-bottom: 2px; }
+  .tags { margin: 4px 0 0; font-size: 8.5pt; }
+  .tags span {
+    display: inline-block;
+    margin: 0 3px 3px 0;
+    padding: 1px 7px;
+    border-radius: 3px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  .actions { max-width: 210mm; margin: 16px auto 0; text-align: right; }
+  .actions button {
+    font: inherit;
+    font-weight: 600;
+    padding: 7px 14px;
+    border: 0;
+    border-radius: 4px;
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer;
+  }
+
+  @media (max-width: 640px) {
+    .page { margin: 0; padding: 0 18px 18px; box-shadow: none; }
+    header { padding-top: 24px; }
+    .job-head { flex-direction: column; gap: 0; }
+    .actions { margin: 12px 18px 0; }
+  }
+
+  @page { size: A4; margin: 12mm 14mm; }
+  @media print {
+    body { background: #fff; font-size: 10pt; }
+    .page { margin: 0; padding: 0; max-width: none; box-shadow: none; }
+    header { padding-top: 6mm; }
+    .actions { display: none; }
+    h2 { break-after: avoid; page-break-after: avoid; }
+    header, .tags span { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div class="actions"><button type="button" onclick="window.print()">Download PDF</button></div>
+<main class="page">
+  <header>
+    <h1>Michael Khaliavski</h1>
+    <p class="headline">Frontend Tech Lead &amp; Full-Stack Engineer · React, TypeScript, Node.js · AI-Assisted Development &amp; LLM Integration</p>
+    <p class="contact" id="contact">
+      <span class="item">Netanya, Israel</span>
+      <span class="item"><a href="mailto:mkhaliavski@gmail.com">mkhaliavski@gmail.com</a></span>
+    </p>
+    <p class="contact">
+      <span class="item"><a href="https://www.linkedin.com/in/mkhaliavski">linkedin.com/in/mkhaliavski</a></span>
+      <span class="item"><a href="https://github.com/mkhaliavski">github.com/mkhaliavski</a></span>
+      <span class="item"><a href="https://mkhaliavski.github.io">mkhaliavski.github.io</a></span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p>Full-stack engineer with 10+ years of building web products with React, TypeScript and Node.js. For the last several years I've specialized in frontend technical leadership: setting architecture and standards and mentoring developers, while staying hands-on in the code. Most recently led the frontend of all AI features (LLM integration, AI agents) and prepared the codebase for AI-assisted development with Claude Code, reaching 100% AI-generated pull requests.</p>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <p><strong>Frontend:</strong> React ecosystem (Next.js, Redux), TypeScript, JavaScript, micro-frontends (Module Federation)</p>
+    <p><strong>Backend &amp; Cloud:</strong> Node.js (Express, NestJS), AWS (Serverless), PostgreSQL</p>
+    <p><strong>AI:</strong> LLM integration, AI agents and agent tools, AI-assisted development (Claude Code), prompt engineering</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="job-head">
+        <p class="job-title">Front End Tech Lead · <span class="company">Sensos</span></p>
+        <p class="dates">Feb 2025 – Present</p>
+      </div>
+      <p class="intro">Sync is a B2B SaaS web app for real-time tracking of shipments and assets (IoT).</p>
+      <ul>
+        <li>Set the frontend direction for the team and mentored 3 full-stack developers on their frontend work.</li>
+        <li>Rebuilt the app on one design system that design and engineering share, with automated checks that keep design and code in sync.</li>
+        <li>Designed the frontend architecture and made it ready for AI agents (code standards, docs, lint checks, end-to-end tests), which brought the team to 100% AI-generated pull requests.</li>
+        <li>Led the frontend of all AI features, from chat and summaries to interactive wizards.</li>
+        <li>Shipped a mobile version of the web app, with screens built for phones on the same codebase.</li>
+        <li>Owned frontend observability end to end, from tracking user actions and session recordings to automatic crash alerts in the team's channel.</li>
+      </ul>
+      <p class="tags"><span>React</span> <span>Next.js</span> <span>TypeScript</span> <span>LLM integration</span> <span>AI agents</span> <span>Claude Code</span></p>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <p class="job-title">Senior Software Engineer · <span class="company">ControlUp</span></p>
+        <p class="dates">Dec 2020 – Feb 2025</p>
+      </div>
+      <p class="intro">ControlUp is an IT management and monitoring platform that gives IT teams real-time visibility into enterprise environments.</p>
+      <ul>
+        <li>Designed and built one of the company's core web applications from scratch, and led its development as the project's tech lead.</li>
+        <li>Introduced a micro-frontend architecture (Module Federation) across the company's frontend apps, which significantly shortened time to market for new features.</li>
+        <li>Set up frontend logging and monitoring, which improved product stability and let the team find and fix bugs before users reported them.</li>
+        <li>Built complex components for the shared UI kit, such as a data table and a Gantt chart.</li>
+        <li>Cut the application's initial load time by more than half.</li>
+        <li>Worked across the stack, including backend tasks in Node.js (Express, NestJS).</li>
+      </ul>
+      <p class="tags"><span>React</span> <span>Redux</span> <span>TypeScript</span> <span>Module Federation</span> <span>Node.js</span> <span>Express</span> <span>NestJS</span></p>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <p class="job-title">Senior Software Engineer · <span class="company">STEPS</span></p>
+        <p class="dates">Mar 2020 – Dec 2020</p>
+      </div>
+      <p>Israeli startup building an app for communities to create and share maps of places. Built features end to end: React and Next.js on the frontend, Node.js on AWS Serverless on the backend. Mentored junior frontend developers.</p>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <p class="job-title">Software Engineer · <span class="company">iTechArt Group</span></p>
+        <p class="dates">Sep 2015 – Aug 2019</p>
+      </div>
+      <p>Outsourced software development company building products for startups and fast-growing tech companies. Built web applications across frontend and backend with React, Knockout JS, Java, ASP.NET MVC, WCF, PostgreSQL and MSSQL.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="job-head">
+      <p class="job-title">Bachelor of Computer Science · <span class="company">BSUIR (Belarusian State University of Informatics and Radioelectronics)</span></p>
+      <p class="dates">2012 – 2017</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <p>Russian (native) · English (professional working) · Hebrew (professional working)</p>
+  </section>
+</main>
+<script>
+  // The phone number is kept out of the public page. When the CV is opened from
+  // a local copy (file://), private.js (git-ignored) adds it for the printed PDF.
+  if (location.protocol === 'file:') {
+    var s = document.createElement('script');
+    s.src = 'private.js';
+    document.head.appendChild(s);
+  }
+</script>
+</body>
 </html>
